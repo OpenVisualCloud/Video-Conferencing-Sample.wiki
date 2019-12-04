@@ -1,1 +1,1 @@
-Powered by Open Visual Cloud [WebRTC software service](https://github.com/OpenVisualCloud/Dockerfiles).
+Powered by Open Visual Cloud [WebRTC service](https://github.com/OpenVisualCloud/Dockerfiles).
